@@ -10,10 +10,7 @@ public class ThreadMisturadora extends Thread {
     }
 
     public void run() {
-
-        resultado =
-            new byte[vetor1.length + vetor2.length];
-
+        resultado = new byte[vetor1.length + vetor2.length];
         int i = 0, j = 0, k = 0;
 
         while (i < vetor1.length && j < vetor2.length) {

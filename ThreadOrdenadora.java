@@ -17,8 +17,7 @@ public class ThreadOrdenadora extends Thread {
         return resultado;
     }
 
-    private byte[] mergeSort(byte[] vetor) {
-
+    public static byte[] mergeSort(byte[] vetor) {
         if (vetor.length <= 1)
             return vetor;
 
@@ -35,11 +34,8 @@ public class ThreadOrdenadora extends Thread {
         return juntar(esquerda, direita);
     }
 
-    private byte[] juntar(byte[] esquerda, byte[] direita) {
-
-        byte[] resultado =
-            new byte[esquerda.length + direita.length];
-
+    private static byte[] juntar(byte[] esquerda, byte[] direita) {
+        byte[] resultado = new byte[esquerda.length + direita.length];
         int i = 0, j = 0, k = 0;
 
         while (i < esquerda.length && j < direita.length) {
